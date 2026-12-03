@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(warbler_batch_header());
+    println!(warbler_batch_record("1,-1,0,0\t1.0\t1.0"));
+    println!(warbler_batch_record("1,0,-1,0\t1.0\t1.0"));
+}
